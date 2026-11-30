@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[extend.allowlist]
+description = "Global allowlist"
+regexes = [
+  '''example\.com''',
+]

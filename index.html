@@ -4,42 +4,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Weather App</title>
+    <title>Weather App - Real-time Weather Information</title>
+    <meta name="description" content="Check real-time weather information for any city worldwide. Get temperature, humidity, wind speed, and weather conditions.">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <div id="card">
+        <div id="header">
+            <h1 id="app-title">Weather App</h1>
+            <button id="unitToggle" class="unit-toggle" aria-label="Toggle temperature unit">°C</button>
+        </div>
         <div id="search">
-            <input id="searchBox" type="text" placeholder="enter city name" spellcheck="false">
-            <button id="searchBtn"><img src="./search.png"></button>
+            <input id="searchBox" type="text" placeholder="Enter city name" spellcheck="false" aria-label="City name">
+            <button id="searchBtn" aria-label="Search weather"><img src="./search.png" alt="Search"></button>
+        </div>
+        <div id="loading">
+            <div class="spinner"></div>
+            <p>Loading weather data...</p>
         </div>
         <div id="error">
             <p>Invalid city name</p>
         </div>
         <div id="weather">
-            <img src="./rain.png" id="weather-icon">
+            <img src="./rain.png" id="weather-icon" alt="Weather icon">
             <h1 id="temp">22°C</h1>
             <h2 id="city">New York</h2>
             <div id="details">
-                <div id="col">
-                    <img src="./humidity.png">
+                <div class="col">
+                    <img src="./humidity.png" alt="Humidity">
                     <div>
                         <p id="humidity">50%</p>
                         <p>Humidity</p>
                     </div>
                 </div>
-                <div id="col">
-                    <img src="./wind.png">
+                <div class="col">
+                    <img src="./wind.png" alt="Wind speed">
                     <div>
-                        <p id="wind">15 Km/hr</p>
+                        <p id="wind">15 km/h</p>
                         <p>Wind Speed</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <script src="app.js"></script>
+    <script type="module" src="app.js"></script>
 </body>
 
 </html>

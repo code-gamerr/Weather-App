@@ -1,44 +1,146 @@
-
 # Weather App
- 
-1. **City Search:** ✨
 
-    - **Easy to Use:** You can easily check the weather for any city by typing the city name in the search box and clicking the search button.
+A modern, secure, and responsive weather application built with vanilla JavaScript. Get real-time weather information for any city worldwide using the Open-Meteo API.
 
-2. **Current Weather Information:** ✨
+🌐 **Live Demo:** [https://code-gamerr.github.io/Weather-App](https://code-gamerr.github.io/Weather-App)
 
-    - **Temperature:** The app shows the current temperature in Celsius for the city you searched for.
-    - **City Name:** It displays the name of the city so you know the weather data is for the correct location.
-    - **Humidity:** You can see the humidity level, which tells you how much moisture is in the air.
-    - **Wind Speed:** The app shows the wind speed, so you can know how windy it is.
+![CI Status](https://github.com/code-gamerr/Weather-App/actions/workflows/ci.yml/badge.svg)
 
-3. **Weather Icons and Backgrounds:** ✨
+## Features
 
-    - **Visual Weather Cues:** The app uses icons to visually represent the weather condition (e.g., a sun for clear skies, clouds for cloudy weather, raindrops for rain).
-    - **Dynamic Backgrounds:** The background of the weather card changes to match the current weather, giving you a more immersive experience (e.g., a rainy background for rainy weather).
+- **🔍 City Search:** Search for any city worldwide to get current weather conditions
+- **🌡️ Real-time Weather Data:** Temperature, humidity, wind speed, and weather conditions
+- **🔄 Unit Toggle:** Switch between Celsius and Fahrenheit with one click
+- **⚡ Fast Loading:** Instant loading state with smooth transitions
+- **❌ Error Handling:** Clear error messages for invalid cities or network issues
+- **🎨 Dynamic Backgrounds:** Background changes based on current weather conditions
+- **📱 Fully Responsive:** Works perfectly on desktop, tablet, and mobile devices
+- **🔒 Secure:** No API keys required - uses free Open-Meteo public API
+- **♿ Accessible:** Semantic HTML and ARIA labels for screen readers
 
-4. **Error Handling:** ✨
+## Technology Stack
 
-    - **Invalid City Warning:** If you type in an invalid city name, the app will show a clear error message saying "Invalid city name," so you can try again with a correct city name.
+- **Frontend:** Vanilla JavaScript (ES6+), HTML5, CSS3
+- **Build Tool:** Vite
+- **Testing:** Vitest
+- **API:** Open-Meteo (free, no key required)
+- **Deployment:** GitHub Pages
+- **CI/CD:** GitHub Actions
 
-5. **Responsive Design:** ✨
+## Getting Started
 
-    - **Works on All Devices:** The app is designed to look good and work well on both computers and mobile devices, so you can check the weather on the go.
+### Prerequisites
 
-6. **Real-time Updates:** ✨
-    - **Up-to-date Information:** Each time you search for a city, the app fetches the latest weather data, ensuring you get the most current information available.
+- Node.js 18+ and npm
 
-### How to Use the App:
+### Installation
 
-1. **Open the App:** ✨
-   Start by opening the weather app on your device.
-2. **Search for a City:** ✨
-    - Type the name of the city you want to check the weather for into the search box.
-    - Click the search button next to the search box.
-3. **View Weather Information:** ✨
-    - After a moment, the app will display the current temperature, city name, humidity, and wind speed for the city you searched.
-    - Look at the weather icon and background to get a quick visual sense of the weather.
-4. **Check for Errors:** ✨
-    - If the city name you entered is incorrect or not found, an error message will appear. Simply try again with a different or corrected city name.
+1. Clone the repository:
 
-🔴 This weather app makes it easy and convenient to stay updated with the current weather conditions for any city, with clear visuals and real-time data.
+```bash
+git clone https://github.com/code-gamerr/Weather-App.git
+cd Weather-App
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+The app will be available at `http://localhost:5173`
+
+## Available Scripts
+
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build locally
+- `npm test` - Run tests once
+- `npm run test:watch` - Run tests in watch mode
+- `npm run test:ui` - Run tests with UI
+- `npm run lint` - Run ESLint
+
+## Environment Variables
+
+This application does not require any environment variables or API keys. It uses the free Open-Meteo public API.
+
+## Testing
+
+The project includes comprehensive unit tests for all data-mapping functions:
+
+```bash
+npm test
+```
+
+Tests cover:
+- Weather condition mapping from API codes
+- Icon selection logic
+- Temperature conversion (Celsius to Fahrenheit)
+- API data transformation
+- Error handling
+
+## Security
+
+This project implements multiple security measures:
+
+- ✅ No API keys required (uses Open-Meteo public API)
+- ✅ Automated dependency vulnerability scanning
+- ✅ Secret scanning with gitleaks
+- ✅ Code security analysis with Semgrep
+- ✅ Regular security audits via CI/CD
+
+**Note:** A previous version had a hardcoded OpenWeatherMap API key that was removed. See [SECURITY.md](SECURITY.md) for details.
+
+## Deployment
+
+The app is automatically deployed to GitHub Pages when changes are pushed to the `main` branch.
+
+### Manual Deployment Setup
+
+To enable GitHub Pages deployment:
+
+1. Go to repository **Settings** → **Pages**
+2. Under "Source", select **GitHub Actions**
+3. The app will be automatically deployed on the next push to `main`
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the ISC License - see the LICENSE file for details.
+
+## Acknowledgments
+
+- Weather data provided by [Open-Meteo](https://open-meteo.com/)
+- Weather icons and assets
+- Font: Poppins from Google Fonts
+
+## Author
+
+**Arnav Singh**
+- GitHub: [@code-gamerr](https://github.com/code-gamerr)
+
+---
+
+Made with ❤️ by Arnav Singh
